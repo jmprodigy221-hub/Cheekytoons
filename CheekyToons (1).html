@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101018">
+<title>CheekyToons — Viral Cartoon Studio</title>
+<style>
+:root{--bg:#0d0d14;--panel:#171722;--panel2:#20202d;--text:#f7f5ff;--muted:#aaa7bb;--pink:#ff4fa3;--purple:#9874ff;--line:#303040;--green:#70e0b0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#30204a 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+button,input,textarea,select{font:inherit}button{cursor:pointer}.shell{max-width:1180px;margin:auto;padding:22px}
+header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:8px 0 24px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px;letter-spacing:-.7px}.logo{width:38px;height:38px;border-radius:13px;background:linear-gradient(135deg,var(--pink),var(--purple));display:grid;place-items:center;font-size:21px}
+.pill{border:1px solid #51466d;border-radius:999px;padding:7px 11px;color:#d7caff;font-size:12px}
+.hero{padding:42px 0 26px;max-width:760px}.eyebrow{color:#ff8cc5;text-transform:uppercase;font-weight:800;font-size:11px;letter-spacing:2px}
+h1{font-size:clamp(34px,7vw,62px);line-height:1.02;letter-spacing:-2.5px;margin:12px 0}.gradient{background:linear-gradient(90deg,#ff72b5,#a58aff);-webkit-background-clip:text;background-clip:text;color:transparent}
+p{color:var(--muted);line-height:1.6}.hero p{font-size:16px;max-width:650px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.btn{border:0;border-radius:12px;padding:12px 16px;font-weight:800;background:linear-gradient(100deg,var(--pink),var(--purple));color:white}.btn.secondary{background:var(--panel2);border:1px solid var(--line);color:var(--text)}.btn:active{transform:scale(.98)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 30px}.stat,.card{background:linear-gradient(145deg,#1a1a27,#14141d);border:1px solid var(--line);border-radius:18px;padding:17px}.stat strong{display:block;font-size:22px}.stat span{color:var(--muted);font-size:12px}
+.section-title{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:28px 0 13px}.section-title h2{font-size:20px;margin:0}.section-title small{color:var(--muted)}
+.grid{display:grid;grid-template-columns:1.2fr .8fr;gap:15px}.card h3{margin:0 0 7px;font-size:17px}.card p{font-size:13px;margin:0 0 15px}
+label{display:block;font-size:12px;color:#d6d2e5;font-weight:700;margin:13px 0 7px}
+input,textarea,select{width:100%;background:#101019;color:var(--text);border:1px solid #383849;border-radius:11px;padding:12px;outline:none}
+textarea{min-height:86px;resize:vertical}input:focus,textarea:focus,select:focus{border-color:var(--purple)}
+.styles{display:grid;grid-template-columns:1fr 1fr;gap:9px}.style{border:1px solid var(--line);border-radius:13px;padding:12px;background:#11111a;color:var(--text);text-align:left}.style.active{border-color:var(--pink);background:#2a1b2b}.style b{display:block;margin-bottom:4px}.style span{font-size:11px;color:var(--muted)}
+.result{display:none;margin-top:14px;padding:15px;background:#11111a;border:1px solid #51466d;border-radius:14px;white-space:pre-wrap;line-height:1.55;font-size:13px}.result.show{display:block}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.step{background:#171722;border:1px solid var(--line);border-radius:14px;padding:13px}.step b{display:block;font-size:13px;margin:8px 0 4px}.step span{font-size:11px;color:var(--muted)}
+.trend{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.trend:last-child{border:0}.trend b{font-size:13px}.trend span{display:block;font-size:11px;color:var(--muted);margin-top:4px}
+.note{border-left:3px solid var(--purple);padding:10px 12px;background:#1b1928;border-radius:0 10px 10px 0;color:#c9c3db;font-size:12px;line-height:1.5;margin-top:15px}
+footer{border-top:1px solid var(--line);margin-top:35px;padding:20px 0;color:var(--muted);font-size:11px}
+@media(max-width:760px){.shell{padding:16px}.grid{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:18px}.steps{grid-template-columns:1fr 1fr}.hero{padding-top:32px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header><div class="brand"><div class="logo">✦</div>CheekyToons</div><div class="pill">YOUR CARTOON VIRAL STUDIO</div></header>
+<section class="hero"><div class="eyebrow">From trending moment to cartoon story</div><h1>Make viral moments<br><span class="gradient">come alive.</span></h1><p>Discover what people are talking about, reinvent the moment as an original 2D or 3D cartoon, and prepare vertical videos for TikTok, Reels and Shorts.</p><div class="actions"><button class="btn" onclick="document.getElementById('studio').scrollIntoView({behavior:'smooth'})">＋ Create a cartoon</button><a href="https://aki1k.com/vitality" target="_blank" rel="noopener"><button class="btn secondary">Explore viral trends ↗</button></a></div></section>
+<div class="stats"><div class="stat"><strong>2D + 3D</strong><span>Animation styles</span></div><div class="stat"><strong>9:16</strong><span>Vertical-first format</span></div><div class="stat"><strong>One studio</strong><span>Ideas, scripts & production</span></div></div>
+<div class="section-title"><h2>Studio workspace</h2><small>Prototype · Version 1</small></div>
+<div class="grid">
+<section class="card" id="studio"><h3>🎬 Create your cartoon concept</h3><p>Start with a trend, a link, or your own idea. CheekyToons will prepare a production brief.</p>
+<label for="idea">What's the viral moment or idea?</label><textarea id="idea" placeholder="Example: A dog dramatically refuses to leave the park..."></textarea>
+<label for="source">Reference link (optional)</label><input id="source" type="url" placeholder="Paste a public video or trend link">
+<label>Choose your cartoon look</label><div class="styles"><button class="style active" id="s3d" onclick="choose('3D')"><b>🎥 Cinematic 3D</b><span>Expressive characters, movie-like scenes</span></button><button class="style" id="s2d" onclick="choose('2D')"><b>💥 Comic 2D</b><span>Bold expressions, playful comic energy</span></button></div>
+<label for="mood">Video mood</label><select id="mood"><option>Funny and highly expressive</option><option>Surprising with a plot twist</option><option>Heartwarming and emotional</option><option>Fast-paced and chaotic</option><option>Inspirational</option></select>
+<label for="duration">Target length</label><select id="duration"><option>15–20 seconds</option><option>20–30 seconds</option><option>30–45 seconds</option><option>45–60 seconds</option></select>
+<div class="actions"><button class="btn" onclick="makeBrief()">Generate production brief</button><button class="btn secondary" onclick="clearForm()">Reset</button></div>
+<div class="result" id="result"></div>
+</section>
+<aside class="card"><h3>🔥 Trend discovery</h3><p>Use the Viral Video Vitality Index as a place to research topics. Check the original creator, context and reuse permissions before making a remake.</p><div class="trend"><div><b>Explore trending videos</b><span>Open the Vitality index</span></div><a href="https://aki1k.com/vitality" target="_blank" rel="noopener" style="color:#ff8cc5">Open ↗</a></div><div class="trend"><div><b>Pick a clear story</b><span>Look for a simple setup and payoff</span></div><span>01</span></div><div class="trend"><div><b>Make it your own</b><span>New characters, dialogue and scenes</span></div><span>02</span></div><div class="trend"><div><b>Prepare vertical edit</b><span>Captions, sound cues and strong hook</span></div><span>03</span></div><div class="note">This first version creates a detailed production brief in your browser. Live trend importing, AI image/video generation, voice services and TikTok publishing need secure service integrations that we'll add next.</div></aside>
+</div>
+<div class="section-title"><h2>How your production pipeline works</h2><small>Built to grow</small></div>
+<div class="steps"><div class="step">🔎<b>1. Discover</b><span>Find a trend and verify its source.</span></div><div class="step">✍️<b>2. Storyboard</b><span>Write a hook, scenes and dialogue.</span></div><div class="step">🎨<b>3. Animate</b><span>Create original 2D or 3D visuals.</span></div><div class="step">📱<b>4. Publish</b><span>Export, review and post with permission.</span></div></div>
+<footer>© 2026 CheekyToons · Independent creative studio concept. Not affiliated with TikTok or the Vitality Index.</footer>
+</div>
+<script>
+let style='3D';
+function choose(s){style=s;document.getElementById('s3d').classList.toggle('active',s==='3D');document.getElementById('s2d').classList.toggle('active',s==='2D')}
+function makeBrief(){
+ const idea=document.getElementById('idea').value.trim();
+ if(!idea){alert('First describe the viral moment or cartoon idea.');document.getElementById('idea').focus();return}
+ const source=document.getElementById('source').value.trim()||'Not supplied';
+ const mood=document.getElementById('mood').value;
+ const duration=document.getElementById('duration').value;
+ const brief=`CHEEKYTOONS — PRODUCTION BRIEF\n\nCONCEPT\n${idea}\n\nREFERENCE\n${source}\nUse the reference for trend context only. Create an original interpretation; do not copy footage, dialogue, music or distinctive characters without permission.\n\nVISUAL STYLE\n${style} cartoon animation. Keep character designs, outfits and proportions consistent across every shot. Use expressive faces, readable silhouettes and polished lighting.\n\nTONE\n${mood}\n\nFORMAT\nVertical 9:16 · ${duration} · TikTok / Reels / Shorts\n\nSUGGESTED STORYBOARD\n1. HOOK (first 1–2 seconds): Open on the funniest or most surprising visual. Add a short on-screen caption.\n2. SETUP: Introduce the original cartoon characters and establish the situation quickly.\n3. ESCALATION: Use 2–3 increasingly funny or dramatic visual beats. Include clear movement and reaction shots.\n4. PAYOFF: Deliver an unexpected but understandable punchline or emotional twist.\n5. END CARD: Finish cleanly; leave safe space for platform UI.\n\nPRODUCTION NOTES\n• Use original character designs and newly written dialogue.\n• Plan each shot with camera angle, character action, expression and sound cue.\n• Add accurate, high-contrast captions and check spelling.\n• Use licensed or original music and sound effects.\n• Review the final video for rights, safety and quality before publishing.\n\nNEXT ASSETS TO CREATE\nCharacter reference sheet · Shot-by-shot storyboard · Voiceover script · Sound plan · Vertical edit.`;
+ const box=document.getElementById('result');box.textContent=brief;box.classList.add('show');
+}
+function clearForm(){document.getElementById('idea').value='';document.getElementById('source').value='';document.getElementById('result').textContent='';document.getElementById('result').classList.remove('show')}
+</script>
+</body></html>
